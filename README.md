@@ -26,4 +26,5 @@ mahir@kosmos ~ % cat book.txt
   <a href="https://www.mahirsabharwal.com">personal website</a> ·
   <a href="https://kosmos.fyi">kosmos</a> ·
   <a href="https://www.linkedin.com/in/mahirsabharwal">linkedin</a>
+  <img src="https://komarev.com/ghpvc/?username=Mahirs7&amp;style=pixel" width="1" height="1" alt="">
 </samp>
